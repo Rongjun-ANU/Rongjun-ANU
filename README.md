@@ -18,6 +18,14 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Lean](https://img.shields.io/badge/Lean-5E5086?style=for-the-badge&logo=lean&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Cython](https://img.shields.io/badge/Cython-F0E040?style=for-the-badge&logo=python&logoColor=306998)
+![Wolfram Language](https://img.shields.io/badge/Wolfram%20Language-DD1100?style=for-the-badge&logo=wolframmathematica&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
@@ -28,8 +36,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-one-green-46.vercel.app/api?username=Rongjun-ANU&count_private=true&show_icons=true&theme=synthwave&cache_seconds=1800" alt="Rongjun's GitHub stats">
-  <img src="https://github-readme-stats-one-green-46.vercel.app/api/top-langs/?username=Rongjun-ANU&layout=compact&count_private=true&show_icons=true&theme=synthwave&cache_seconds=1800" alt="Top Langs">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rongjun-ANU&theme=github_dark" alt="Rongjun's GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rongjun-ANU&theme=github_dark" alt="Top languages across repositories">
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rongjun-ANU&theme=synthwave" alt="GitHub Streak">
@@ -38,7 +46,7 @@
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rongjun-ANU&bg_color=0F172A&color=C4B5FD&line=E9D5FF&point=F5D0FE&area=true&hide_border=true" alt="Contribution graph">
+  <img src="https://ghchart.rshah.org/FF2E93/Rongjun-ANU" alt="GitHub contribution graph">
 </p>
 
 <br><br>
