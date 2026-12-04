@@ -46,6 +46,9 @@
 ### 📈 Contribution Graph
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rongjun-ANU&theme=github_dark" alt="Contribution activity trend over the past year">
+</p>
+<p align="center">
   <img src="https://ghchart.rshah.org/FF2E93/Rongjun-ANU" alt="GitHub contribution graph">
 </p>
 
