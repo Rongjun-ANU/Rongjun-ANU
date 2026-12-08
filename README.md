@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/profile-trophy.svg" alt="Profile showcase banner" />
+  <img src="assets/astrophysics-banner.svg" alt="Astrophysics banner featuring a spiral galaxy" />
 </p>
 
 ### 🌟 Profile Highlights
@@ -36,7 +36,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rongjun-ANU&theme=github_dark" alt="Rongjun's GitHub stats">
+  <img src="https://github-stats-extended.vercel.app/api?username=Rongjun-ANU&show_icons=true&theme=synthwave" alt="Rongjun's GitHub stats and rank">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rongjun-ANU&theme=github_dark" alt="Top languages across repositories">
 </p>
 <p align="center">

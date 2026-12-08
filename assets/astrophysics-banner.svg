@@ -1,0 +1,56 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Astrophysics banner with a spiral galaxy">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D20"/>
+      <stop offset="0.58" stop-color="#17133A"/>
+      <stop offset="1" stop-color="#101A35"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="0" cy="0" r="1" gradientTransform="matrix(190 0 0 120 730 115)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F472B6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arm" x1="600" y1="70" x2="865" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#F9A8D4"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="matrix(0 25 -25 0 742 111)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="0.38" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="28" fill="url(#background)"/>
+  <rect width="900" height="220" rx="28" fill="url(#nebula)"/>
+  <rect x="16" y="16" width="868" height="188" rx="22" stroke="#A5B4FC" stroke-opacity="0.24" stroke-width="2"/>
+
+  <g fill="#F8FAFC">
+    <circle cx="72" cy="42" r="1.5" opacity="0.75"/>
+    <circle cx="140" cy="163" r="1" opacity="0.6"/>
+    <circle cx="206" cy="58" r="1.5" opacity="0.85"/>
+    <circle cx="278" cy="188" r="1" opacity="0.6"/>
+    <circle cx="344" cy="38" r="1" opacity="0.7"/>
+    <circle cx="421" cy="176" r="1.5" opacity="0.75"/>
+    <circle cx="500" cy="54" r="1" opacity="0.7"/>
+    <circle cx="555" cy="188" r="1.5" opacity="0.8"/>
+    <circle cx="612" cy="37" r="1" opacity="0.6"/>
+    <circle cx="833" cy="47" r="1.5" opacity="0.8"/>
+    <circle cx="860" cy="171" r="1" opacity="0.7"/>
+  </g>
+  <circle cx="116" cy="92" r="2" fill="#67E8F9"/>
+  <circle cx="375" cy="104" r="2" fill="#F9A8D4"/>
+  <circle cx="794" cy="184" r="2" fill="#A5B4FC"/>
+
+  <text x="58" y="82" fill="#A5B4FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">ASTROPHYSICS  /  STAR FORMATION</text>
+  <text x="56" y="127" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="31" font-weight="700">Exploring the Universe</text>
+  <text x="59" y="157" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Observing and simulating galaxies</text>
+
+  <g transform="rotate(-18 742 111)">
+    <ellipse cx="742" cy="111" rx="143" ry="48" stroke="#A5B4FC" stroke-opacity="0.3" stroke-width="1.5"/>
+    <path d="M607 110C630 76 682 58 728 66C783 75 805 113 780 143C760 168 713 164 700 139C689 117 707 94 733 95C756 96 765 113 754 126" stroke="url(#arm)" stroke-linecap="round" stroke-width="9"/>
+    <path d="M874 111C851 146 799 164 753 156C698 147 676 109 701 79C721 54 768 58 781 83C792 105 774 128 748 127C725 126 716 109 727 96" stroke="url(#arm)" stroke-linecap="round" stroke-opacity="0.75" stroke-width="6"/>
+  </g>
+  <circle cx="742" cy="111" r="31" fill="url(#core)"/>
+  <circle cx="742" cy="111" r="5" fill="#FFF7ED"/>
+</svg>
